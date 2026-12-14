@@ -1,0 +1,10 @@
+[package]
+name = "watchdog_core"
+version = "0.1.0"
+edition = "2021"
+description = "Phase 3 watchdog core: config validation, per-channel metrics, health classification. Pure std, no ROS, no clock."
+publish = false
+
+# Hard rule (phase3_contract.md §1): zero non-std dependencies.
+# All time is passed in as `now_ns: u64`; the core never reads a clock.
+[dependencies]

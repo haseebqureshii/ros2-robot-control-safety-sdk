@@ -1,0 +1,8 @@
+# Phase 3 Rust watchdog workspace (docs/phase3_contract.md §1).
+#
+# `watchdog_node` is deliberately EXCLUDED so `cargo test` never resolves
+# `rclrs`, which may be absent (contract §1, §9).
+[workspace]
+resolver = "2"
+members = ["watchdog_core"]
+exclude = ["watchdog_node"]
