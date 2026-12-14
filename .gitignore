@@ -1,0 +1,68 @@
+# Secrets & local AI/agent configuration
+opencode.json
+.opencode/
+.env
+.env.*
+*.key
+*.pem
+
+# ROS 2 / colcon build & test artifacts
+build/
+install/
+log/
+.colcon/
+
+# Datasets, rosbags, and large raw media (keep outside repo)
+data/
+datasets/
+*.bag
+*.db3
+*.mcap
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# C++ build & IDE artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+*.exe
+compile_commands.json
+.cache/
+.clangd/
+
+# Rust / Cargo artifacts
+target/
+**/*.rs.bk
+
+# Python & ML artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.pt
+*.pth
+*.ckpt
+# Keep only small, explicitly tracked ONNX models if desired:
+# !models/*.onnx
+
+# OS & editor files
+.DS_Store
+._.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# euroc_manifest.json
+/config/euroc_manifest.json

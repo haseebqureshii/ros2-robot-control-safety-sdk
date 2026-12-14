@@ -1,0 +1,14 @@
+# Request a safety-mode change on cpp_control_sdk.
+#
+# "SAFE_STOP"          - latch a safe stop (always succeeds; output ramps to zero).
+# "NOMINAL"/"DEGRADED" - clear a latched safe stop. Fails (success=false) while a
+#                        hard violation (overspeed, IMU limit, non-finite sample)
+#                        is active. After a successful clear the machine recovers
+#                        through DEGRADED before returning to NOMINAL.
+string mode
+---
+bool success
+# State after the request was applied: "NOMINAL", "DEGRADED", or "SAFE_STOP".
+string current_state
+# Human-readable explanation; empty on plain success.
+string message
